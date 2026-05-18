@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Building AI Agents with ADK: From Single Agents to Multi-Agent Systems</title>
+    <meta name="description" content="Workshop covering how to build AI agents using the ADK framework, focusing on how agents can use tools, maintain memory, and collaborate.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-robot"></i>
+                <span>ADK Track</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#focus">Focus</a></li>
+                <li><a href="#learn">What You'll Learn</a></li>
+                <li><a href="#labs">Labs & Codelabs</a></li>
+            </ul>
+            <a href="#labs" class="btn btn-primary">Start Learning</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <div class="badge">Student Track</div>
+            <h1>Building AI Agents with ADK</h1>
+            <h2>From Single Agents to Multi-Agent Systems</h2>
+            <p>Discover how to design agents that go beyond simple responses and execute complex, multi-step workflows using tool usage, memory, and collaborative patterns.</p>
+            <div class="hero-actions">
+                <a href="#labs" class="btn btn-primary btn-lg"><i class="fa-solid fa-rocket"></i> Get Started</a>
+                <a href="#focus" class="btn btn-secondary btn-lg"><i class="fa-solid fa-circle-info"></i> Learn More</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="glass-card visual-card">
+                <div class="node node-1"><i class="fa-solid fa-brain"></i></div>
+                <div class="node node-2"><i class="fa-solid fa-wrench"></i></div>
+                <div class="node node-3"><i class="fa-solid fa-database"></i></div>
+                <div class="node node-center"><i class="fa-solid fa-robot"></i></div>
+                <svg class="connections" width="100%" height="100%">
+                    <!-- Animated lines connecting nodes drawn via CSS -->
+                </svg>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="focus" class="section">
+            <div class="section-header">
+                <h2>Track Focus</h2>
+                <div class="divider"></div>
+            </div>
+            <div class="focus-grid">
+                <div class="glass-card feature-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-layer-group"></i></div>
+                    <h3>Core Design Principles</h3>
+                    <p>Participants will be introduced to core agent design principles, including enabling tool usage and adding conversational memory.</p>
+                </div>
+                <div class="glass-card feature-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-network-wired"></i></div>
+                    <h3>Multi-Agent Systems</h3>
+                    <p>Learn how to structure individual agents into highly scalable and collaborative multi-agent systems to solve complex tasks.</p>
+                </div>
+                <div class="glass-card feature-card">
+                    <div class="icon-wrapper"><i class="fa-solid fa-gears"></i></div>
+                    <h3>Workflow Execution</h3>
+                    <p>Design agents that go beyond simple responses to successfully execute autonomous, multi-step workflows.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="learn" class="section section-dark">
+            <div class="container-split">
+                <div class="split-content">
+                    <h2>What You'll Learn</h2>
+                    <ul class="learning-list">
+                        <li>
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span>How to design and build AI agents using the ADK framework</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span>Enabling agents with tools and external integrations</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span>Implementing agent memory for contextual interactions</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span>Understanding the Agent-as-a-Tool pattern</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span>Building multi-agent workflows (Sequential, Router, Loop, Parallel)</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check-circle"></i>
+                            <span>Applying agents to real-world problem-solving scenarios</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="split-content prerequisites-box">
+                    <div class="glass-card prereq-card">
+                        <h3><i class="fa-solid fa-clipboard-list"></i> Prerequisites</h3>
+                        <div class="prereq-item">
+                            <i class="fa-solid fa-lightbulb text-accent"></i>
+                            <p>Foundational understanding of generative AI concepts</p>
+                        </div>
+                        <div class="prereq-item">
+                            <i class="fa-brands fa-python text-accent"></i>
+                            <p>Basic proficiency in Python and familiarity with command line usage</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="labs" class="section">
+            <div class="section-header text-center">
+                <h2>Hands-on Learning</h2>
+                <p>Put theory into practice with our guided codelabs and challenges.</p>
+                <div class="divider mx-auto"></div>
+            </div>
+            
+            <div class="labs-grid">
+                <div class="glass-card lab-card">
+                    <div class="lab-badge">Codelab</div>
+                    <h3>ADK Crash Course</h3>
+                    <h4>From Beginner To Expert</h4>
+                    <p>Dive deep into the ADK framework. Start from the absolute basics and work your way up to building sophisticated multi-agent systems.</p>
+                    <a href="https://codelabs.developers.google.com/onramp/instructions#11" target="_blank" class="btn btn-outline">
+                        <i class="fa-solid fa-code"></i> Start Codelab
+                    </a>
+                </div>
+
+                <div class="glass-card lab-card featured-lab">
+                    <div class="lab-badge">Google Skills Lab</div>
+                    <h3>Engineer AI Agents with ADK</h3>
+                    <h4>Course Description</h4>
+                    <p>This course introduces the basics of building AI agents on Google Cloud. It focuses on how agents interact with models, use tools, and execute simple workflows.</p>
+                    <ul class="lab-features">
+                        <li><i class="fa-solid fa-arrow-right"></i> Configure agents to interact with LLMs</li>
+                        <li><i class="fa-solid fa-arrow-right"></i> Use tools within an agent workflow</li>
+                        <li><i class="fa-solid fa-arrow-right"></i> Practice through a guided challenge lab</li>
+                    </ul>
+                    <a href="https://www.skills.google/course_templates/1596" target="_blank" class="btn btn-primary w-100">
+                        <i class="fa-solid fa-graduation-cap"></i> View Course
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo">
+                <i class="fa-solid fa-robot"></i>
+                <span>Building AI Agents with ADK</span>
+            </div>
+            <p>Empowering students to build the next generation of AI agents.</p>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CodeWithDeveloper AI Tracks. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
